@@ -1,0 +1,43 @@
+PowerAdmin ("dns.kaizengarden.net":http://dns.kaizengarden.net) is currently where you manage your DNS zone file and records. You must create your zone file(s) before your websites and email will work.
+
+h2. Creating and editing zone files and records
+
+When you log in to PowerAdmin, you'll be on the Index page and see several items in a list. We'll focus on the three that specifically relate with creating and editing DNS zones and records: 
+
+* List zones
+* List zone templates
+* Add master zone
+
+h3. List zones
+
+Clicking *List zones* presents a list of the zones you have. Upon first login you should see a single zone for your primary domain. Click the edit (paper/pencil) icon at left of the zone and you'll see the full set of records created for that domain. If you need to add records for another (secondary) domain, it's a good idea to make a template of the default zone record set by using the *Save as new template* controls.
+
+h3. List zone templates
+
+Clicking *List zone templates* will display a list of any templates you have created, so if you created a template of the default zone set as mentioned above, you'd find that template listed here later.
+
+h3. Add master zone
+
+*Add master zone* is where you add a new zone file:
+
+# Click on *Add master zone* menu item. A new zone requires data for *Zone name*, *Owner*, *Type*, and, optionally, *Template*.
+# In the *Zone name* field add your secondary domain (e.g., "yourdomain.tld"). 
+# The *Owner* field you'll likely leave alone.
+# The *Type* field should be set as "Native".
+# If you want to use a *Template*, select it here. For example, if you used the default template mentioned earlier, it would create all the records in that template. 
+# As an alternative to step 5, you can add all the zones one by one.
+# Click the *Add zone* button under the fields for each pass of step 6.
+
+If you didn't use a template in step 5, your zone will be created (highlighted in green at top of screen). Click the link and you'll be put in edit mode of the new zone. A single SOA record will exist. You can create new records for the zone using the controls in the middle of the edit screen.
+
+If you did use a template in step 5, then you just need to adjust the record values accordingly. This can save you some time if you have many records.
+
+Following is an example of many such records using Jacques' "ataris.me" domain. 
+
+!https://dl.dropboxusercontent.com/u/673214/dns-zone-example.png(Example zone file.)!
+
+h2. Adding email zone records only
+
+If you only wanted to point email to Kaizen Garden's separate mail system and not your website too (i.e., not point nameservers to your Kaizen Garden IP address), then you only need the main SOA record and the MX record.
+
+Here's "an example":http://www.google.com/url?q=http%3A%2F%2Fdiscuss.kaizengarden.co%2Fviewtopic.php%3Fpid%3D600%23p600&sa=D&sntz=1&usg=AFQjCNHnlp5_BL8WzitmiiXT090BnCDuMQ of how an MX record matches up with the DNS management controls at DNS Made Easy.
