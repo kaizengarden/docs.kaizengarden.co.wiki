@@ -1,0 +1,7 @@
+*My Kaizen Garden* ("my.kaizengarden.co":https://my.kaizengarden.co) is the first step for "setting up email":Setting-up-email, but it will eventually be your personal dashboard for managing much more.
+
+h2. In the future
+
+Work is in progress to integrate "MailDB":MailDB and "PowerAdmin":PowerAdmin features into the My Kaizen Garden dashboard. Then will come the ability to manage mailing lists, including the cronjob needed to process queue bits on the lists server. 
+
+*Attention:* If you you do not have login details for My Kaizen Garden, "Contact Kaizen Garden":Help with a support ticket to request it.
