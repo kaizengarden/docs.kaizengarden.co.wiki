@@ -1,0 +1,10 @@
+*Apache* is the web server Kaizen Garden uses for shared hosting.
+
+*Note:* Please ensure when you reverse proxy you always use the IP address and not a hostname like mysite.com so that we can avoid doing a DNS lookup.
+
+h3. Apache Directives
+
+Since recent "Virtualmin":Virtualmin/Webmin upgrades, the FollowSymLinks directive has been disabled for security reasons (so that exploits that symlink to a folder under your webroot no longer expose the contents of the entire server, like a number of other providers have been doing lately).
+
+bc. Options -Indexes IncludesNOEXEC SymLinksifOwnerMatch -MultiViews +ExecCGI
+AllowOverride All Options=ExecCGI,Includes,IncludesNOEXEC,Indexes,MultiViews,SymLinksIfOwnerMatch
