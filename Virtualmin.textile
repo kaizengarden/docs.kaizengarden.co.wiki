@@ -1,0 +1,31 @@
+Virtualmin is where you configure your web server and create databases. Your server assignment, Virtualmin login details, and URL are provided in your _Welcome_ email from Kaizen Garden. Once logged in, you'll see the following menu options, including a Webmin link at top:
+
+!https://dl.dropboxusercontent.com/u/673214/vmin1.png(Virtualmin menu options)!
+
+There is a _lot_ of functionality provided in Virtualmin, but we describe only enough here to get your website up and running in basic fashion. If you need more insight, try "Virtualmin's docs":http://www.virtualmin.com/documentation, or bring it up in the "forum":http://dicuss.kaizengarden.co where it can be explored.
+
+h1. Creating and editing MySQL databases
+
+If you're going to use a database with your website, you need to create it. This is done under the *Edit Databases* controls, as follow:
+
+# Select the server in the dropdown menu for which you're creating a database. (You're primary server is active by default.)
+# Click "Edit Databases". (It opens the databases list. If you're just starting out, you won't have any yet.)
+# Click "Create a new database" above the list.
+# Type in the name you want. (It's prefixed with the name of your primary account.)
+# Optionally, you may select a specific character set (UTF-8 is always a good idea) and collation order.
+
+After you have a database with data in it, you can manage it three ways: 
+
+* In Virtualmin via the "Manage" link in the database list
+* Via phpMyAdmin (see your _Welcome_ email for server name and login credentials)
+* Connecting with "Secure Shell":Secure-Shell (SSH) and using @mysql@ at the command-line
+
+h1. Edit users
+
+The only thing you can do under "Edit Users" is manage your own user password. Kaizen Garden does not allow additional users to have SFTP access to your server or databases, so even though you can walk through the motions of creating such accounts here, they will not work.
+
+Likewise, you cannot create user email accounts here, they won't work. Email is set up by first logging into "My Kaizen Garden":My-Kaizen-Garden to establish a new email domain on the Kaizen Garden mail server, then logging into "MailDB":MailDB to create your respective email accounts for that domain. Login credentials for both locations are provided in your _Welcome_ email.
+
+h1. Create and edit virtual servers
+
+Use these controls when you create another web domain under your primary account.
