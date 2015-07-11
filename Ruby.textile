@@ -1,0 +1,5 @@
+h3. Required Ruby versions
+
+You need to be running *AT LEAST* Ruby 2.0.0, preferably later. If you have an earlier version, you need to stop what you're doing and upgrade ASAP.
+
+Ryan Bates from Railscasts has published a video explaining "how to upgrade":http://railscasts.com/episodes/415-upgrading-to-rails-4?autoplay=true.
