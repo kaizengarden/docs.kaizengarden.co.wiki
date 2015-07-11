@@ -1,0 +1,7 @@
+h3. Referrer logs
+
+Textpattern makes use of a txp_logs table to record site visit referral information. This table can get large quickly depending on the popularity of a website, and whether you even choose to collect site referrers. Kaizen Garden will run a script every Sunday (7am GMT) to clear data in the txp_logs table.
+
+h3. PHP 5.5.4
+
+There's an incompatibility issue with PHP 5 and Textpattern 4.5.4 down. You can not downgrade PHP on Kaizen Garden's shared servers, so "upgrading your Textpattern installation":http://textpattern.com/latest.zip to the latest stable release is your solution (and generally recommended for security reasons anyway).
