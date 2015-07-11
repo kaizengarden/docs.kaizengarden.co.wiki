@@ -1,0 +1,50 @@
+h2. Account limits
+
+Shared hosting account limits depend on which plan you have purchased.
+
+*Gold accounts:*
+
+* Domains = 50
+* Disk space = 20GB
+* Bandwidth = 120GB
+* Databases = 10
+
+*Silver accounts:*
+
+* Domains = 25
+* Disk space = 10GB
+* Bandwidth = 60GB
+* Databases = 50
+
+*Bronze accounts:*
+
+* Domains = 10
+* Disk space = 5GB
+* Bandwidth = 30GB
+* Databases = 20
+
+h2. Resource caps
+
+Solaris Projects is used to enforce process limits and resource consumption.
+
+*Gold accounts:*
+
+* Per account memory (applies to RSS) = 300MB
+* Per process memory (applies to total virtual memory swap) = 150MB
+* Process = 25
+
+*Silver accounts:*
+
+* Per account memory = 175MB
+* Per process memory = 100MB
+* Process = 20
+
+*Bronze accounts:*
+
+* Per account memory = 100MB
+* Per process memory = 75MB
+* Process = 25
+
+h2. Security
+
+Kaizen Garden employs one-way password hashes using Blowfish.
