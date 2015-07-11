@@ -1,0 +1,20 @@
+Kaizen Garden uses "SmartMachines":Server-packages for shared web hosting. ("SmartMachines" and "shared servers" mean the same thing in our documentation.)
+
+Here are their spacey names: 
+
+* Atlantis
+* Auriga
+* Challenger
+* Columbia
+* Constellation
+* Daedalus
+* Discovery
+* Endeavour
+* Enterprise
+* Nimbari
+* Narcissus
+* Nemesis
+* Nostromo
+* Sulaco
+
+Your _Welcome_ email from Kaizen Garden indicates which server you're assigned to, and provides URL to your respective control panels.
