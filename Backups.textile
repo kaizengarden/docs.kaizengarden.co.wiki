@@ -1,0 +1,7 @@
+Kaizen Garden keeps 7-day ZFS snapshots for each shared server. Snapshots are duplicated to an offsite data center.
+
+You're advised to keep copies of your data. Backup scripts that work on Kaizen Garden's shared hosting service are available that you can use from a git clone:
+
+bc. git clone https://github.com/jacques/backup-scripts.git
+
+See "instructions for using scripts":https://github.com/jacques/backup-scripts/.
