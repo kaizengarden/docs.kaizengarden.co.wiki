@@ -1,0 +1,37 @@
+You can request to have dedicated IP addresses and/or SSL certificates.
+
+h2. Dedicated IP addresses
+
+Dedicated IP Addresses cost $60/year with a $50 setup charge.
+
+h2. SSL Certificates
+
+Best practice for SSL Certificates is that the Private Key is regenerated each year. At present a 2048-bit SSL Private Key is recommended. Kaizen Garden resells Symantec's GeoTrust RapidSSL certificates.
+
+h3. RapidSSL certificate pricing
+
+This covers domains with and without "www.":
+
+* Setup = $50
+* Yearly = $60
+
+h3. RapidSSL wildcard certificate pricing
+
+This covers domains with sub-domains (e.g., *.example.com):
+
+* Setup = $50
+* Yearly = $200
+
+h3. SSL commands
+
+Generating a SSL Private Key:
+
+bc. openssl genrsa -out example.com.key 2048@
+
+Generate a Certificate Signing Request (CSR) for a key:
+
+bc. openssl req -new -key example.com.key -out example.com.csr
+
+Check contents of a CSR:
+
+bc. openssl req -text -noout -verify -in example.com.csr
