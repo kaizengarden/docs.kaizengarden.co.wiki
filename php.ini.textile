@@ -1,0 +1,30 @@
+Each domain has a separate @php.ini@ file which is passed to @php fastcgi processes@. The file can be found as follows (replace "username" with your primary account username):
+
+Primary (account) domain:
+ 
+bc. /users/home/username/etc/php5/php.ini 
+
+Secondary (virtual) domains:
+
+bc. /users/home/username/domains/domain.name/etc/php5/php.ini
+
+You can also make a few file configurations, if necessary, directly in "Virtualmin":Virtualmin by doing the following:
+
+# Log into Virtualmin.
+# Select the server domain you want to edit.
+# Click Services.
+# Click PHP 5 Configuration.
+
+h2. Enabling PHP extensions
+
+To enable PHP extensions for a given domain, open the @php.ini@ file (see locations above), and search for the commented-out line for the extension. For example, the "zlib" extension would be found at 
+
+bc. ;extension=zlib.so
+
+Uncomment the line by removing the semicolon that precedes it, *then restart php*.
+
+h2. Restarting php fastcgi processes
+
+From command-line:
+
+bc. pkill -9 php
