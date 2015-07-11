@@ -1,0 +1,22 @@
+h3. Why have I received a PayPal Send Money Request?
+
+We are sending out PayPal Send Money Requests to users a few days after invoicing to a small selected group of users to test options to reduce the lead time for settlement of invoices.
+
+h3. How do I deploy an application which uses multiple third-party dependencies?
+
+First, ensure you're using a version control system (VCS) like Subversion or Git. PHP has a system called "Composer":http://www.getcomposer.org/ which manages dependencies for you. You should be checking in your dependencies into your VCS repository to have known, tested copies of dependencies.
+
+Search on "packagist.org":http://packagist.org for packages you use. Some examples are:
+
+* phpunit/phpunit
+* smarty/smarty
+
+One way to do it is to place configuration files outside of the webroot and then have a bootstrap script contain a line to a script outside of the web root:
+
+bc. <?php
+require_once __DIR__ . '../bootstrap.php';
+
+Then you have in your bootstrap file:
+
+bc. <?php
+require_once __DIR__ . '/vendor/autoload.php';
