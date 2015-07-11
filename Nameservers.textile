@@ -1,0 +1,6 @@
+These are Kaizen Garden's nameservers. Use these to change the nameserver records at your registrar. 
+
+* dns1.kaizengarden.net
+* dns2.kaizengarden.net
+* dns3.kaizengarden.net
+* dns4.kaizengarden.net
