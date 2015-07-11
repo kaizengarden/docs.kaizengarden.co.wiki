@@ -1,0 +1,17 @@
+h3. IP blocking
+
+Kaizen Garden blocks requests from IP's known to host exploited software (i.e. scripts trying to dictionary attack your WordPress installation). You are encouraged to enable the *All in One Security Firewall* extension. 
+
+Ask support for the email address to send all failed login attempts data to, so it's imported into Kaizen Garden's abuse tracking system. 
+
+Ensure you update all the secret bits in your @wp-config.php@ file. Get a new random set of strings from "api.wordpress":https://api.wordpress.org/secret-key/1.1/.
+
+h3. Installing WordPress
+
+From the command line:
+
+bc. cd domains/domain.name/web/public/
+
+bc. wget http://wordpress.org/latest.tar.gz
+
+bc. gtar --strip-components=1 -zxvf latest.tar.gz
