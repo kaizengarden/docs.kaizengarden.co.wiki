@@ -1,0 +1,51 @@
+Setting up email at Kaizen Garden is currently a three-step process, after changing "nameservers":Nameservers at your registrar:
+
+# Create your MX record in "PowerAdmin":PowerAdmin (follow for help with this step)
+# Define your email domain in "My Kaizen Garden":My-Kaizen-Garden
+# Creating your accounts in "MailDB":MailDB
+
+See your _Welcome_ email from Kaizen Garden for initial login details. "Submit a support ticket":https://kaizengarden.zendesk.com/hc/en-gb/requests/new if you're missing login accounts.
+
+These instructions assume your MX record at PowerAdmin is created and working.
+
+h2. Creating email domains (at My Kaizen Garden)
+
+# Login into My Kaizen Garden.
+# Click the Mail menu item. (This presents the *Your Mail Domains* screen.)
+# Enter your primary account's web domain name and extension in the *Domain* field (e.g., "yourdomain.tld") and click *Add domain* button. IMPORTANT: You'll be shown a username (e.g., postmaster@yourdomain.tld) and a password specifically for this email domain; copy/paste it to a text file or write it down BEFORE you exit screen, and keep it handy.
+# Repeat step 3 for each secondary domain you want mail for in the future. DON'T FORGET to write down the respective username and password each time.
+
+h2. Creating email accounts and aliases
+
+* Log into MailDB using the username/password details you got from step 3 above. You'll see two tables. The top is a summary table that you can use to move between "Users" and "Aliases" later. The bottom will be the User Listing table by default.
+* In the User Listing table, add the "username", "password", and "quota (in megabytes)" you want for a given email account to be setup on the domain. Click the *Create* button. Repeat this for each additional email account you want. (Note: if you get the "quota" wrong, you may have to delete the record and recreate it. Editing an existing record is a little buggy.)
+* If you need to create any email aliases, click the *Aliases* link in the top table, and the bottom table will change to *Aliases Listing*, where you can then add aliases as needed.
+* Logout.
+* Repeat the previous steps for each additional (secondary) domain you want to set up emails and aliases for, using the correct 'postmaster' and password you got from step 4 when creating the domains.
+
+h2. Configuring email accounts in mail clients
+
+The following Incoming and Outgoing server settings are _supposed_ to work for any mail client. Note that Kaizen Garden supports SSL on both IMAP and POP3. The SSL certificate for the email server is for mailstore01.kaizengarden.net, so using that as the server name in both instances has you covered.
+
+*Incoming:*
+
+* Server name: mailstore01.kaizengarden.net
+* Type: IMAP (or POP3)
+* Port: 143
+* Security: STARTTLS 
+
+*Outgoing:*
+
+* Server name: mailstore01.kaizengarden.net
+* Type: SMTP
+* Port: 587
+* Security: STARTTLS
+
+Authenticate using the email usernames and passwords you established in MailDB (step 2 in previous section).
+
+Note: The above ingoing/outgoing configurations have been found to not always work depending on what client or version you have. For example, here are two working configurations for to two versions of Thunderbird:
+
+* "Older version":http://discuss.kaizengarden.co/viewtopic.php?pid=589#p589
+* "Newer, version 31.7.0":http://discuss.kaizengarden.co/viewtopic.php?pid=2319#p2319
+
+Please share other client configurations that may be different in the "tutorials forum":http://discuss.kaizengarden.co/viewforum.php?id=16.
