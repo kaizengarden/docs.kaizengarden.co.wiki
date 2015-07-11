@@ -1,0 +1,19 @@
+Kaizen Garden runs *Mailman 2.1.18.1* -- relayed via lists01.kaizengarden.net -- including patches to make it work with providers like Yahoo, AOL, and whichever else that have DMARC enabled and reject emails from their email addresses (i.e., @aol.com, @yahoo.com, etc.).
+
+h2. Requesting a mailing list
+
+For the time being, we manually add the lists to *lists01.kaizengarden.net* for you. Write to *support@kaizengarden.co* with subject heading, "Mailman list request", and provide the _listname_ and _lists.domain.name_ you wish to have mailing lists enabled for.  
+
+(*Note:* Eventually you'll be able to manage this in "My Kaizen Garden":My-Kaizen-Garden, including the cronjob to process the queue bits on the lists server.)
+
+h2. DNS Entries
+
+To make the mailing list work, add the following DNS entries in "PowerAdmin":PowerAdmin:
+
+bc. lists       IN    A     23.105.140.240
+                IN    MX    lists.domain.name
+                IN    TXT   “v=spf1 ip4:23.105.140.240 ~all"
+
+h2. Developer note
+
+"We prob should use something list lists._spf.kaizengarden.net so we can change things for when we have the smarthosts for outgoing mail in place." - Jacques
