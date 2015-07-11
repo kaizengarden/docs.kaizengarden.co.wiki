@@ -1,0 +1,42 @@
+When running a reverse proxy from Apache please use 127.0.0.1 as the IP instead of a hostname.
+
+From a "sample nginx.conf file":https://gist.github.com/jacques/56d691ed473293b84f1c from Ryan Booker (a Github-formatted gist):
+
+bc.. worker_processes 2;
+pid /users/home/ryanbooker/domains/hireshq.com/var/run/nginx.pid;
+error_log /users/home/ryanbooker/domains/hireshq.com/logs/nginx/error.log;
+
+events {
+  worker_connections 1024;
+}
+
+http {
+  ##
+  # Basic Settings
+  ##
+  sendfile on;
+  tcp_nopush on;
+  tcp_nodelay off;
+
+  include nginx-mime.types;
+  default_type application/octet-stream;
+
+  ##
+  # Log Settings
+  ##
+  access_log /users/home/ryanbooker/domains/hireshq.com/logs/nginx/access.log;
+  error_log /users/home/ryanbooker/domains/hireshq.com/logs/nginx/error.log;
+  client_body_temp_path /users/home/ryanbooker/domains/hireshq.com/tmp/nginx/client_body_temp 1 2;
+  proxy_temp_path /users/home/ryanbooker/domains/hireshq.com/tmp/nginx/proxy_temp;
+  fastcgi_temp_path /users/home/ryanbooker/domains/hireshq.com/tmp/nginx/fastcgi_temp;
+  uwsgi_temp_path /users/home/ryanbooker/domains/hireshq.com/tmp/nginx/uwsgi_temp;
+  scgi_temp_path /users/home/ryanbooker/domains/hireshq.com/tmp/nginx/scgi_temp;
+
+  ##
+  # Gzip Settings
+  ##
+  gzip on;
+  gzip_disable "msie6";
+
+  include /users/home/ryanbooker/domains/hireshq.com/etc/nginx/sites-enabled/*;
+}
