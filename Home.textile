@@ -11,7 +11,6 @@ Your account has four administration locations that will be needed along the way
 
 h2. Walk-throughs 
 
-* "Backups":Backups (how to; also, you're advised to)
 * "Email accounts":Email-accounts
 * "Email mailing lists":Email-mailing-lists (Mailman)
 
@@ -21,6 +20,7 @@ h2. Shared server information
 * "Package applications":Package-applications (what's available)
 * "Limits and caps":Limits-and-caps (based on your account type)
 * "Security":Security (various topics)
+* "Backups":Backups (how to; also, you're advised to)
 * "Add-ons":Account-add-ons (dedicated IPs, SSL certificate, etc.)
 
 h2. Content publishing systems
