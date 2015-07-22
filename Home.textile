@@ -11,7 +11,7 @@ Your account has four administration locations that will be needed along the way
 
 h2. Walk-throughs 
 
-* "Backups":Backups
+* "Backups":Backups (how to; also, you're advised to)
 * "Email accounts":Email-accounts
 * "Email mailing lists":Email-mailing-lists (Mailman)
 
