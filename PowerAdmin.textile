@@ -40,4 +40,19 @@ h2. Adding email zone records only
 
 If you only wanted to point email to Kaizen Garden's separate mail system and not your website too (i.e., not point nameservers to your Kaizen Garden IP address), then you only need the main SOA record and the MX record.
 
-Here's "an example":http://www.google.com/url?q=http%3A%2F%2Fdiscuss.kaizengarden.co%2Fviewtopic.php%3Fpid%3D600%23p600&sa=D&sntz=1&usg=AFQjCNHnlp5_BL8WzitmiiXT090BnCDuMQ of how an MX record matches up with the DNS management controls at DNS Made Easy.
+h3. DNS Made Easy
+
+Kaizen Garden's PowerAdmin is, well, powerful -- and better than what most web hosts will provide you. Having it available means you won't even need to pay for dedicated services like DNS Made Easy (DNSME). But in case you do use DNS Made Easy, or are thinking about it, here's how the MX record matches up between DNSME and Kaizen Garden's PowerAdmin controls.
+
+
+|_. Field name in KG |_. Field name in DNSME |_. Value in both cases |
+| Name | Name[1] | domain.tld |
+| Server | Content[2] | mailstore01.kaizengarden.net |
+| MX Level | Priority | 10 |
+| TTL | TTL | 1800/86400[3] |
+
+fn1. The *Name* field in DNSME is possible by leaving the field empty (the default), which outputs "domain.tld".
+
+fn2. The *Content* field in DNSME is possible by adding a single period after the 'mailstore' location.
+
+fn3. The default "Time to Live":http://www.dnsknowledge.com/whatis/time-to-live-ttl/ (TTL) value is 1800 at KG, and 86400 at DNSME. You can change them to your liking.
