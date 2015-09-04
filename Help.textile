@@ -14,7 +14,7 @@ If you're just curious about something, the *community forum* is still a good pl
 
 Two caveats about Twitter:
 
-# No community manager is watching our Twitter account (yet?). Don't expect an immediate reply.
+# No community manager is watching our Twitter account. Don't expect an immediate reply.
 # If your tweet seems to be of a help support nature, you will be pointed to the support ticket channel above, if replied to at all.
 
 h2. If platforms are down
