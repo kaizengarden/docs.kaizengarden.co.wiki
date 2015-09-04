@@ -6,7 +6,7 @@ If you have need of technical assistance as it applies to services you have paid
 
 h2. Community forum (general stuff)
 
-If your inquiry is of a general tech nature, we recommend you "ask in the community forum":http://discuss.kaizengarden.co/viewforum.php?id=2 where others may help you more quickly. If the forum website is down, write to the support address above and let use know.
+If your inquiry is of a general tech nature, we recommend you "ask in the community forum":http://discuss.kaizengarden.co/viewforum.php?id=2 where others may help you more quickly. If the forum website is down, write to the support address above to report it.
 
 h2. Twitter (curiosities only)
 
