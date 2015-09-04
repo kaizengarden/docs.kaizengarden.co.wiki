@@ -1,12 +1,12 @@
 Use these according to the nature of your issue/inquiry, and you're certain to get help sooner. (It's an HR constraint. Help us help you by using the right channel.)
 
-h2. Support tickets (for paid services)
+h2(#sec1). Support tickets (for paid services)
 
 If you have need of technical assistance as it applies to services you have paid for, or of a non-public nature, write to *support@kaizengarden.co*. Provide your account and server name so we can quickly identify you, then clearly detail the nature of your issue/request.
 
 h2. Community forum (general stuff)
 
-If your inquiry is of a general tech nature, we recommend you "ask in the community forum":http://discuss.kaizengarden.co/viewforum.php?id=2 where others may help you more quickly.
+If your inquiry is of a general tech nature, we recommend you "ask in the community forum":http://discuss.kaizengarden.co/viewforum.php?id=2 where others may help you more quickly. If the forum website is down, write to the support address above and let use know.
 
 h2. Twitter (curiosities only)
 
@@ -16,3 +16,7 @@ Two caveats about Twitter:
 
 # No community manager is watching our Twitter account (yet?). Don't expect an immediate reply.
 # If your tweet seems to be of a help support nature, you will be pointed to the support ticket channel above, if replied to at all.
+
+h2. If platforms are down
+
+If your web server or any other Kaizen Garden platform is down, write to the "support email":#sec1 at top and report the situation.
