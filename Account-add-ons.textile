@@ -4,11 +4,11 @@ h2. Dedicated IP addresses
 
 Dedicated IP Addresses cost $60/year with a $50 setup charge.
 
-h2. SSL Certificates
+h2. Secure Sockets Layer (SSL) Certificates
 
-Best practice for SSL Certificates is that the Private Key is regenerated each year. At present a 2048-bit SSL Private Key is recommended. Kaizen Garden resells Symantec's GeoTrust RapidSSL certificates.
+Best practice for Secure Sockets Layer (SSL) certificates -- and the newer incarnation, "Transport Layer Security":https://en.wikipedia.org/wiki/Transport_Layer_Security (TLS) -- is to regenerate the Private Key each year. A 2048-bit key is recommended. Kaizen Garden resells Symantec's RapidSSL GeoTrust certificates.
 
-h3. RapidSSL certificate pricing
+h3. Certificate pricing
 
 This covers domains with and without "www.":
 
