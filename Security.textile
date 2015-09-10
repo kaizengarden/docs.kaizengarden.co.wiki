@@ -3,7 +3,7 @@ Various topics on system security.
 On this page:
 
 * "Secure Shell (SSH) Fingerprints":Security#secure-shell-ssh-fingerprints
-* "Transport Layer Security (TLS) Certificates":Security#transport-layer-security-tls-certificates
+* "Secure Sockets Layer (SSL) Certificates":Security#secure-sockets-layer-ssl-certificates
 
 h2. Secure Shell (SSH) Fingerprints
 
@@ -67,6 +67,6 @@ Note: That German flag should be "*de*" surrounded by "*:*". (Crazy Github wiki 
 * RSA Key: ? 
 * DSA Key: ?
 
-h2. Transport Layer Security (TLS) Certificates
+h2. Secure Sockets Layer (SSL) Certificates
 
-TLS certificates -- formerly known as Secure Socket Layer (SSL) -- are a Kaizen Garden "add-on":account-add-ons.
+SSL certificates are a Kaizen Garden "add-on":account-add-ons.
